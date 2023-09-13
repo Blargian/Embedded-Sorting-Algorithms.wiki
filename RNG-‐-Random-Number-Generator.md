@@ -35,3 +35,5 @@ mode.
 
 	`return OK;`
 `};`
+
+In the above code the `__HAL_RCC_RNG_FORCE_RESET()` macro is used to reset the RNG (Random Number Generator) peripheral. This is typically done after enabling the peripheral clock with `__HAL_RCC_RNG_CLK_ENABLE()` to ensure that the peripheral starts in a known state. 
