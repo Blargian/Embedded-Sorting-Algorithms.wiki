@@ -1,6 +1,6 @@
 Some STM32 series have a built in Random Number Generator (RNG). The following is a short guide on how to get it setup. 
 
-The information on this page is pulled from [this tutorial ](https://www.youtube.com/watch?v=v3waRSyUiYs&list=PLZG3B16V95OAL5ia8RCtLvGbGFwFicVoL&index=7&t=827s) 
+The information on this page, especially the class implementation, is pulled from [this tutorial ](https://www.youtube.com/watch?v=v3waRSyUiYs&list=PLZG3B16V95OAL5ia8RCtLvGbGFwFicVoL&index=7&t=827s) 
 
 Firstly, activate it in CubeMX. Security → RNG: 
 
