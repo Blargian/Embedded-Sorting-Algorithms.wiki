@@ -1,1 +1,1 @@
-Welcome to the Embedded-Sorting-Algorithms wiki!
+Welcome to the Embedded-Sorting-Algorithms wiki! Here you'll find some information which helps to explain parts of the code and hardware setup. Working with the hardware can sometimes be confusing if you are unfamiliar with it so I hope this wiki will be a source of help. 
