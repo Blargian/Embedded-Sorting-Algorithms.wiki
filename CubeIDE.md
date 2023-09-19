@@ -1,0 +1,14 @@
+# Converting project to C++ 
+
+1. Right click the project and click 'convert to c++'
+2. Rename 'main.c' to 'main.cpp'
+
+If you get an error when building something like 'fatal error: ..\..\Core\Src\main.c: No such file or directory' then the project is still looking for 'main.c' and not 'main.cpp'. This can be fixed by searching the project for '.project' and change mentions of `main.c` to `main.cpp` in `.project` which is located under the directory of STM32F746G_DISCO.  
+
+```
+<link>
+    <name>Application/User/Core/main.cpp</name>
+    <type>1</type>
+    <locationURI>$%7BPARENT-1-PROJECT_LOC%7D/Core/Src/main.cpp</locationURI>
+</link>
+```
