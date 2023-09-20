@@ -15,6 +15,8 @@ If you get an error when building something like 'fatal error: ..\..\Core\Src\ma
 
 # Issues encountered
 
-`undefined reference to vApplicationIdleHook` I solved this by disabling the idle hook in CubeMX under Freertos config parameters: 
+1. `undefined reference to vApplicationIdleHook` I solved this by disabling the idle hook in CubeMX under Freertos config parameters: 
 
 <img width="650" alt="image" src="https://github.com/Blargian/Embedded-Sorting-Algorithms/assets/41984034/a675f5d1-75c4-43db-a93f-00431d68a4c3">
+
+2. Deleting image in TouchGFXDesigner resulted in a compilation failing trying to find 'image_bg.cpp'. Solved this by manually deleting the debug folders in the project and then generating the code from TouchGFXDesigner again. 
